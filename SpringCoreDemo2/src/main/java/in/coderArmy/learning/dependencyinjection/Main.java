@@ -1,9 +1,10 @@
-package in.coderArmy;
+package in.coderArmy.learning.dependencyinjection;
 
 
+import in.coderArmy.CartService;
+import in.coderArmy.User;
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
-import org.springframework.core.annotation.Order;
 
 public class Main {
     public static void main(String[] args) {
@@ -12,6 +13,15 @@ public class Main {
         OrderService orderService = context.getBean(OrderService.class);
 
         orderService.order();
+
+//        CartService cartService = new CartService();
+//        cartService.addToCart();
+
+        CartService cartService = context.getBean(CartService.class);
+        cartService.addToCart();
+
+        User user = context.getBean(User.class);
+        System.out.println(user.getName());
 
 
     }

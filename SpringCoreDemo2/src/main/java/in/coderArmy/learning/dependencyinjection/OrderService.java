@@ -1,6 +1,7 @@
-package in.coderArmy;
+package in.coderArmy.learning.dependencyinjection;
 
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Component;
 
 @Component
@@ -11,7 +12,7 @@ public class OrderService {
 
 
     @Autowired       // Constructor Injection recommended approach
-    public OrderService(PaymentService paymentService) {
+    public OrderService(@Qualifier("cp") PaymentService paymentService) {
         this.paymentService = paymentService;
     }
 
