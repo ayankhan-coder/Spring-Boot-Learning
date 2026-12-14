@@ -6,7 +6,7 @@ import org.springframework.stereotype.Component;
 @Component
 public class PaymentService {
 
-    @Autowired
+//    @Autowired
     private OrderService orderService;
 
 //    public PaymentService(OrderService orderService) {
@@ -14,6 +14,6 @@ public class PaymentService {
 //    }
     public void pay(){
         System.out.println("payment done");
-        orderService.getOrderDetails();
+//        orderService.getOrderDetails();    // this is the extra work doing causing circularDependency
     }
 }
