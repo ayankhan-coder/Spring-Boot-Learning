@@ -1,11 +1,14 @@
 package in.coderArmy.learning.dependencyinjection.circulardependency;
 
-/* Circular Dependency in java occurs when two or more classes depends on each other */
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
 
 public class Main {
+
     public static void main(String[] args) {
-
-        A a = new A();
-
+        ApplicationContext context = new AnnotationConfigApplicationContext(AppConfig.class);
+        OrderService orderService = context.getBean(OrderService.class);
     }
+
+
 }
