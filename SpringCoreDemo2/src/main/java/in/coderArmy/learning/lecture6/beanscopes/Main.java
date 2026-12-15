@@ -17,6 +17,8 @@ public class Main {
         but we can always create it manually using new keyword
          */
 
+        /*prototype scope does not create object initially it creates a new object whenever it calls */
+
 
 
 
