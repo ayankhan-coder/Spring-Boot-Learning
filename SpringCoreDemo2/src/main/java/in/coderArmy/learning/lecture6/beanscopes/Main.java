@@ -19,6 +19,9 @@ public class Main {
 
         /*prototype scope does not create object initially it creates a new object whenever it calls */
 
+        /*@Lazy can also help resolve Circular Dependency but resolving is not good approach and preventing that
+         circular dependency does not happen is a good approach */
+
 
 
 

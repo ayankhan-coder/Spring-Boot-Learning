@@ -7,4 +7,5 @@ import org.springframework.context.annotation.Scope;
 @Configuration
 @ComponentScan
 public class AppConfig {
+
 }
