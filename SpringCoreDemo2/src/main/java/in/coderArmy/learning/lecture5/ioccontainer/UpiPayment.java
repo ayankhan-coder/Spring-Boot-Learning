@@ -1,4 +1,4 @@
-package in.coderArmy.learning.dependencyinjection;
+package in.coderArmy.learning.lecture5.ioccontainer;
 
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Component;
@@ -6,10 +6,10 @@ import org.springframework.stereotype.Component;
 @Component
 //@Primary
 //@Qualifier
-@Qualifier("cp")
-public class CardPayment implements PaymentService {
+@Qualifier("up")
+public class UpiPayment implements PaymentService {
     @Override
     public void pay() {
-        System.out.println("Payment By CARD");
+        System.out.println("Payment By UPI");
     }
 }

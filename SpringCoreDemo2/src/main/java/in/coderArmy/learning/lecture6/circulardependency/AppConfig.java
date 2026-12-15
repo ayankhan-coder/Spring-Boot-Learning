@@ -1,4 +1,4 @@
-package in.coderArmy.learning.dependencyinjection.circulardependency;
+package in.coderArmy.ok;
 
 import org.springframework.context.annotation.ComponentScan;
 import org.springframework.context.annotation.Configuration;

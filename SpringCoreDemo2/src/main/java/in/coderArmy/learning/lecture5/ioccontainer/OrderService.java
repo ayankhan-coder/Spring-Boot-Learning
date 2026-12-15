@@ -1,4 +1,4 @@
-package in.coderArmy.learning.dependencyinjection;
+package in.coderArmy.learning.lecture5.ioccontainer;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Qualifier;

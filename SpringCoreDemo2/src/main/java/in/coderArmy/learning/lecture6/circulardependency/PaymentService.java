@@ -1,6 +1,5 @@
-package in.coderArmy.learning.dependencyinjection.circulardependency;
+package in.coderArmy.ok;
 
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Component;
 
 @Component
