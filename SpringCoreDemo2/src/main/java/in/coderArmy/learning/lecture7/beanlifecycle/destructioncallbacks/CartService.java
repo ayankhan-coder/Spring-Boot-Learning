@@ -1,12 +1,13 @@
 package in.coderArmy.learning.lecture7.beanlifecycle.destructioncallbacks;
 
 import jakarta.annotation.PostConstruct;
+import jakarta.annotation.PreDestroy;
 import org.springframework.beans.factory.DisposableBean;
 import org.springframework.stereotype.Component;
 
 import java.util.HashMap;
 import java.util.Map;
-//@Component
+@Component
 public class CartService /*implements DisposableBean*/ {
 
     Map<Integer,String> map;
@@ -29,14 +30,20 @@ public class CartService /*implements DisposableBean*/ {
         System.out.println(map.get(value));
     }
 
+    @PreDestroy
+    public void stop(){
+        map.clear();
+        System.out.println("Bean Destroyed");
+    }
+
 //    @Override
 //    public void destroy() throws Exception {
 //        map.clear();
 //        System.out.println("Bean Destroyed");
 //    }
 
-    public void stop(){
-        map.clear();
-        System.out.println("Bean Destroyed");
-    }
+//    public void stop(){
+//        map.clear();
+//        System.out.println("Bean Destroyed");
+//    }
 }

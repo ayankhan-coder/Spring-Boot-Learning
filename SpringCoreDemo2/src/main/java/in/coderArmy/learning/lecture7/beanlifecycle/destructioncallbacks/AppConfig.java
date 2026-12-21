@@ -5,12 +5,12 @@ import org.springframework.context.annotation.ComponentScan;
 import org.springframework.context.annotation.Configuration;
 
 @Configuration
-//@ComponentScan
+@ComponentScan
 public class AppConfig {
-    @Bean(initMethod = "start",destroyMethod = "stop")
-    public CartService cartService(){
-        return new CartService();
-    }
+//    @Bean(initMethod = "start",destroyMethod = "stop")
+//    public CartService cartService(){
+//        return new CartService();
+//    }
 
 
 }

@@ -9,6 +9,7 @@ public class Main {
 
         ConfigurableApplicationContext context = new AnnotationConfigApplicationContext(AppConfig.class);
         context.close();
+
     }
 
 }
