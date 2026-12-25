@@ -6,8 +6,18 @@
 
     <!-- bean definitions here -->
 
-    <bean id = "orderService" class = "in.coderArmy.learning.lecture8.xmlconfiguration.OrderService"/>
-    <bean id = "orderService2" class = "in.coderArmy.learning.lecture8.xmlconfiguration.OrderService"/>
+    <bean id="paymentService" class="in.coderArmy.learning.lecture8.xmlconfiguration.PaymentService">
+        <constructor-arg value="Upi"/>
+        <constructor-arg value="500"/>
+    </bean>
+
+    <bean id = "orderService" class = "in.coderArmy.learning.lecture8.xmlconfiguration.OrderService">
+
+        <constructor-arg ref="paymentService"/>
+
+    </bean>
+<!--    <bean id = "orderService2" class = "in.coderArmy.learning.lecture8.xmlconfiguration.OrderService"/>-->
+
 
 
 </beans>

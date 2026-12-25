@@ -1,12 +1,17 @@
 package in.coderArmy.learning.lecture8.xmlconfiguration;
 
+import java.nio.file.Path;
+
 public class OrderService {
 
-    public OrderService() {
+    private PaymentService paymentService;
+    public OrderService(PaymentService paymentService) {
+        this.paymentService = paymentService;
         System.out.println("Order Service Created");
     }
 
     public void placeOrder(){
+        paymentService.pay();
         System.out.println("Order Placed");
     }
 }
