@@ -21,8 +21,15 @@ public class Main {
 //        OrderService or = context.getBean("orderService2",OrderService.class); // this is a good approach
 
 
+//        OrderService orderService = context.getBean("orderService",OrderService.class);
+//        orderService.placeOrder();
+
+
         OrderService orderService = context.getBean("orderService",OrderService.class);
         orderService.placeOrder();
+
+
+
 
     }
 }

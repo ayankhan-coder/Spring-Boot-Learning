@@ -6,14 +6,14 @@
 
     <!-- bean definitions here -->
 
-    <bean id="paymentService" class="in.coderArmy.learning.lecture8.xmlconfiguration.PaymentService">
-        <constructor-arg value="Upi"/>
-        <constructor-arg value="500"/>
-    </bean>
-    
-    <bean id="orderService" class="in.coderArmy.learning.lecture8.xmlconfiguration.OrderService">
-        <property name="paymentService" ref="paymentService"/>
-    </bean>
+<!--    <bean id="paymentService" class="in.coderArmy.learning.lecture8.xmlconfiguration.UpiPaymentService">-->
+<!--        <constructor-arg value="Upi"/>-->
+<!--        <constructor-arg value="500"/>-->
+<!--    </bean>-->
+<!--    -->
+<!--    <bean id="orderService" class="in.coderArmy.learning.lecture8.xmlconfiguration.OrderService">-->
+<!--        <property name="paymentService" ref="paymentService"/>-->
+<!--    </bean>-->
 
 <!--    <bean id = "orderService" class = "in.coderArmy.learning.lecture8.xmlconfiguration.OrderService">-->
 
@@ -21,6 +21,14 @@
 
 <!--    </bean>-->
 <!--    <bean id = "orderService2" class = "in.coderArmy.learning.lecture8.xmlconfiguration.OrderService"/>-->
+
+
+    <bean id="upiPaymentService" class="in.coderArmy.learning.lecture8.xmlconfiguration.UpiPaymentService"/>
+    <bean id="cardPaymentService" class="in.coderArmy.learning.lecture8.xmlconfiguration.CardPaymentService"/>
+
+    <bean id="orderService" class="in.coderArmy.learning.lecture8.xmlconfiguration.OrderService">
+        <constructor-arg ref="upiPaymentService"/>
+    </bean>
 
 
 
