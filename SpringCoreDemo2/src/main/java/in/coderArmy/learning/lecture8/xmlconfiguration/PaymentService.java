@@ -9,7 +9,6 @@ public class PaymentService {
         this.amount = amount;
         this.type = type;
     }
-
     public void pay(){
         System.out.println("Payment Done With "+type+" Amount :"+amount);
     }

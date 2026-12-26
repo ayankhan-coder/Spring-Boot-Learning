@@ -24,6 +24,5 @@ public class Main {
         OrderService orderService = context.getBean("orderService",OrderService.class);
         orderService.placeOrder();
 
-
     }
 }
