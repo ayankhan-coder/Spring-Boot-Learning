@@ -10,12 +10,16 @@
         <constructor-arg value="Upi"/>
         <constructor-arg value="500"/>
     </bean>
-
-    <bean id = "orderService" class = "in.coderArmy.learning.lecture8.xmlconfiguration.OrderService">
-
-        <constructor-arg ref="paymentService"/>
-
+    
+    <bean id="orderService" class="in.coderArmy.learning.lecture8.xmlconfiguration.OrderService">
+        <property name="paymentService" ref="paymentService"/>
     </bean>
+
+<!--    <bean id = "orderService" class = "in.coderArmy.learning.lecture8.xmlconfiguration.OrderService">-->
+
+<!--        <constructor-arg ref="paymentService"/>-->
+
+<!--    </bean>-->
 <!--    <bean id = "orderService2" class = "in.coderArmy.learning.lecture8.xmlconfiguration.OrderService"/>-->
 
 
