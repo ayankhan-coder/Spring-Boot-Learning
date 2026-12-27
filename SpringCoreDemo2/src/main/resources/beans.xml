@@ -23,13 +23,24 @@
 <!--    <bean id = "orderService2" class = "in.coderArmy.learning.lecture8.xmlconfiguration.OrderService"/>-->
 
 
-    <bean id="upiPaymentService" class="in.coderArmy.learning.lecture8.xmlconfiguration.UpiPaymentService"/>
-    <bean id="cardPaymentService" class="in.coderArmy.learning.lecture8.xmlconfiguration.CardPaymentService"/>
+<!--    <bean id="upiPaymentService" class="in.coderArmy.learning.lecture8.xmlconfiguration.UpiPaymentService"/>-->
+<!--    <bean id="cardPaymentService" class="in.coderArmy.learning.lecture8.xmlconfiguration.CardPaymentService"/>-->
 
-    <bean id="orderService" class="in.coderArmy.learning.lecture8.xmlconfiguration.OrderService">
-        <constructor-arg ref="upiPaymentService"/>
+<!--    <bean id="orderService" class="in.coderArmy.learning.lecture8.xmlconfiguration.OrderService">-->
+<!--        <constructor-arg ref="upiPaymentService"/>-->
+<!--    </bean>-->
+
+
+
+    <bean id="userService" class="in.coderArmy.learning.lecture8.xmlconfiguration.UserService">
+        <constructor-arg name="users">
+            <list>
+                <value>Ayan</value>
+                <value>Don</value>
+                <value>Owais</value>
+            </list>
+        </constructor-arg>
     </bean>
-
 
 
 </beans>

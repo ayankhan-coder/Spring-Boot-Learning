@@ -25,9 +25,12 @@ public class Main {
 //        orderService.placeOrder();
 
 
-        OrderService orderService = context.getBean("orderService",OrderService.class);
-        orderService.placeOrder();
+//        OrderService orderService = context.getBean("orderService",OrderService.class);
+//        orderService.placeOrder();
 
+
+        UserService userService = context.getBean("userService",UserService.class);
+        System.out.println(userService.getUsers());
 
 
 
