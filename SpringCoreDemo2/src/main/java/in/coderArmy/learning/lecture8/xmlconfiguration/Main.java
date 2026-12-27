@@ -7,7 +7,7 @@ import org.springframework.core.annotation.Order;
 public class Main {
     public static void main(String[] args) {
 
-        ApplicationContext context = new ClassPathXmlApplicationContext("beans.xml");
+        ClassPathXmlApplicationContext context = new ClassPathXmlApplicationContext("beans.xml");
 
         // Get Bean By Type
 //        OrderService orderService = context.getBean(OrderService.class); // Error Occurs if 2 Beans are Defined in beans.xml
@@ -29,9 +29,12 @@ public class Main {
 //        orderService.placeOrder();
 
 
-        UserService userService = context.getBean("userService",UserService.class);
-        System.out.println(userService.getUsers());
+//        UserService userService = context.getBean("userService",UserService.class);
+//        System.out.println(userService.getUsers());
 
+
+        UserService userService = context.getBean("userService",UserService.class);
+        context.close();
 
 
     }

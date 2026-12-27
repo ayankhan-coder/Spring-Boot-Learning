@@ -32,15 +32,20 @@
 
 
 
-    <bean id="userService" class="in.coderArmy.learning.lecture8.xmlconfiguration.UserService">
-        <constructor-arg name="users">
-            <list>
-                <value>Ayan</value>
-                <value>Don</value>
-                <value>Owais</value>
-            </list>
-        </constructor-arg>
-    </bean>
+<!--    <bean id="userService" class="in.coderArmy.learning.lecture8.xmlconfiguration.UserService">-->
+<!--        <constructor-arg name="users">-->
+<!--            <list>-->
+<!--                <value>Ayan</value>-->
+<!--                <value>Don</value>-->
+<!--                <value>Owais</value>-->
+<!--            </list>-->
+<!--        </constructor-arg>-->
+<!--    </bean>-->
 
+
+
+<bean id="userService" class="in.coderArmy.learning.lecture8.xmlconfiguration.UserService"
+      init-method="init"
+      destroy-method="cleanUp"/>
 
 </beans>

@@ -4,13 +4,26 @@ import java.util.List;
 
 public class UserService {
 
-    private List<String> users;
+//    private List<String> users;
+//
+//    public UserService(List<String> users) {
+//        this.users = users;
+//    }
+//
+//    public List<String> getUsers() {
+//        return users;
+//    }
 
-    public UserService(List<String> users) {
-        this.users = users;
+
+    public UserService() {
+        System.out.println("UserService Constructor");
     }
 
-    public List<String> getUsers() {
-        return users;
+    public void init(){
+        System.out.println("Post Construct Method Called");
+    }
+
+    public void cleanUp(){
+        System.out.println("Pre Destroy Method Called");
     }
 }
