@@ -6,30 +6,27 @@ import org.springframework.stereotype.Component;
 @Component
 public class PaymentGateway {
 
-    @Value("${paymentGateway.type}")
-    private String type;
+//    @Value("${paymentGateway.type}")
+//    private String type;
+//
+//    @Value("${paymentGateway.retry}") // we can also do with field
+//    private int retry;
+//
+//    public PaymentGateway(@Value("${paymentGateway.type:Cash}") String type,@Value("${paymentGateway.retry}") int retry) {
+//        this.type = type;
+//        this.retry = retry;
+//    }
 
-    @Value("${paymentGateway.retry}") // we can also do with field
-    private int retry;
+    private PaymentProperty paymentProperty;
 
-    public PaymentGateway(@Value("${paymentGateway.type:Cash}") String type,@Value("${paymentGateway.retry}") int retry) {
-        this.type = type;
-        this.retry = retry;
+    public PaymentGateway(PaymentProperty paymentProperty) {
+        this.paymentProperty = paymentProperty;
     }
 
-    public String getType() {
-        return type;
+    public String getType(){
+        return paymentProperty.getType();
     }
-
-    public int getRetry() {
-        return retry;
-    }
-
-    public void setRetry(int retry) {
-        this.retry = retry;
-    }
-
-    public void setType(String type) {
-        this.type = type;
+    public int getRetry(){
+        return paymentProperty.getRetry();
     }
 }
