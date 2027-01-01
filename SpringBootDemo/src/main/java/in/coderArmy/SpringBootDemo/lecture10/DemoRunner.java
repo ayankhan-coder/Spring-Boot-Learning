@@ -2,10 +2,11 @@ package in.coderArmy.SpringBootDemo.lecture2;
 
 import org.springframework.boot.ApplicationArguments;
 import org.springframework.boot.ApplicationRunner;
+import org.springframework.boot.CommandLineRunner;
 import org.springframework.stereotype.Component;
 
 @Component
-public class DemoRunner implements ApplicationRunner {
+public class DemoRunner implements /*ApplicationRunner*/ CommandLineRunner {
 
     private PaymentGateway paymentGateway;
 
@@ -14,7 +15,12 @@ public class DemoRunner implements ApplicationRunner {
     }
 
     @Override
-    public void run(ApplicationArguments args) throws Exception {
+    public void run(String... args) throws Exception {
         paymentGateway.run();
     }
+
+//    @Override
+//    public void run(ApplicationArguments args) throws Exception {
+//        paymentGateway.run();
+//    }
 }
