@@ -25,3 +25,4 @@ public class PaymentProperty {
         this.retry = retry;
     }
 }
+

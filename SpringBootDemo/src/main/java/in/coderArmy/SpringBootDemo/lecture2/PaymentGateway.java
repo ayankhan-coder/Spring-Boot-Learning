@@ -29,4 +29,9 @@ public class PaymentGateway {
     public int getRetry(){
         return paymentProperty.getRetry();
     }
+
+    public void run(){
+        System.out.println(getRetry());
+        System.out.println(getType());
+    }
 }

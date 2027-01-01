@@ -9,14 +9,15 @@ import org.springframework.context.ApplicationContext;
 public class DemoApplication {
     public static void main(String[] args) {
 
-        ApplicationContext context =
+//        ApplicationContext context =
+
                 SpringApplication.run(DemoApplication.class, args);
 
-        PaymentGateway paymentGateway = context.getBean(PaymentGateway.class);
-
-
-        System.out.println(paymentGateway.getRetry());
-        System.out.println(paymentGateway.getType());
+//        PaymentGateway paymentGateway = context.getBean(PaymentGateway.class);
+//
+//
+//        System.out.println(paymentGateway.getRetry());
+//        System.out.println(paymentGateway.getType());
 
 
     }
