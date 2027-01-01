@@ -1,6 +1,5 @@
-package in.coderArmy.SpringBootDemo.lecture2;
+package in.coderArmy.SpringBootDemo.lecture10;
 
-import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
 
 @Component

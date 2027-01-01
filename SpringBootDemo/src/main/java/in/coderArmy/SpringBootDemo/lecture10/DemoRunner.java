@@ -1,7 +1,5 @@
-package in.coderArmy.SpringBootDemo.lecture2;
+package in.coderArmy.SpringBootDemo.lecture10;
 
-import org.springframework.boot.ApplicationArguments;
-import org.springframework.boot.ApplicationRunner;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.stereotype.Component;
 

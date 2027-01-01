@@ -1,8 +1,7 @@
-package in.coderArmy.SpringBootDemo.lecture2;
+package in.coderArmy.SpringBootDemo.lecture10;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
-import org.springframework.context.ApplicationContext;
 
 
 @SpringBootApplication

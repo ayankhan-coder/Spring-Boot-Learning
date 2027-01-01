@@ -1,4 +1,4 @@
-package in.coderArmy.SpringBootDemo.lecture1;
+package in.coderArmy.SpringBootDemo.lecture9;
 
 import org.springframework.stereotype.Component;
 
